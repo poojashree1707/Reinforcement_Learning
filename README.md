@@ -6,6 +6,16 @@ This project focuses on optimizing delivery fees for two competing food delivery
 
 The project uses a market simulation and a Q-Learning algorithm to study how competing platforms can learn pricing strategies through repeated interactions.
 
+### Dataset
+
+**Dataset:**  Food Orders New Delhi
+
+**https://www.kaggle.com/datasets/shahbazaliml/food-orders-new-delhi?resource=download**
+
+The dataset is used as the project dataset for exploring food-order information.
+
+The project also uses a simplified simulated market and customer demand model to evaluate the impact of different delivery fee combinations.
+
 ### Objectives
 
 - Define two competing food delivery platforms.
@@ -25,16 +35,6 @@ The project uses a market simulation and a Q-Learning algorithm to study how com
 - Reinforcement Learning
 - Q-Learning
 
-### Dataset
-
-**Dataset:**  Food Orders New Delhi
-
-**https://www.kaggle.com/datasets/shahbazaliml/food-orders-new-delhi?resource=download**
-
-The dataset is used as the project dataset for exploring food-order information.
-
-The project also uses a simplified simulated market and customer demand model to evaluate the impact of different delivery fee combinations.
-
 ## Project Workflow
 
 1. **Data Loading and Exploration** – Load the food orders dataset and examine its structure.
@@ -48,14 +48,9 @@ The project also uses a simplified simulated market and customer demand model to
 
 ## Visualizations
 
-The project includes visualizations such as:
-
-- Customer demand distribution.
-- Delivery fee vs. customer demand.
-- Revenue comparison between platforms.
-- Profit comparison.
-- Pricing strategy heatmap.
-- Revenue vs. profit analysis.
+This project includes two visualizations:
+- Line Graph – Represents the changes in pricing and performance over multiple iterations.
+- Horizontal Bar Graph – Compares the performance of FoodExpress and QuickEats.
 
 ## Conclusion
 
